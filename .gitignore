@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+app/build/
+*.iml
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.hprof
+.navigation/
+captures/
+
+# Gradle wrapper (필요시 직접 추가: gradle wrapper 명령 실행)
+!gradle-wrapper.jar
+
+# OS
+.DS_Store
+
+# Keystore (실제 서명 키는 절대 커밋하지 마세요)
+*.jks
+*.keystore
